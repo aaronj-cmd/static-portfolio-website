@@ -1,3 +1,12 @@
+:root {
+  --bulma-family-primary: 'Inter', sans-serif;
+  --bulma-title-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3, .title {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -7,6 +16,8 @@ body {
     radial-gradient(at 50% 0%, rgb(4, 74, 114) 0, transparent 50%), 
     radial-gradient(at 100% 0%, rgb(0, 59, 50) 0, transparent 50%);
   background-attachment: fixed;
+  scroll-behavior: smooth;
+  
 }
 
 .navbar{
@@ -22,9 +33,17 @@ body {
   backdrop-filter: blur(30px);
 }
 
+#banner-name{
+  font-family: 'Inter', sans-serif;
+  font-size: 3.5rem;
+  font-weight: bolder;
+}
+
 #banner-buttons{
   background: linear-gradient(90deg, #00d1b2, #3273dc);
 }
+
+
 
 .gradient-text {
   background: linear-gradient(90deg, #00d1b2, #3273dc);
@@ -109,4 +128,8 @@ body {
   background-color: rgba(255, 255, 255, 0.09);
   backdrop-filter: blur(30px);
   border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+#skills .tag{
+  font-weight: bold;
 }
